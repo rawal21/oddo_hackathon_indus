@@ -76,7 +76,7 @@ A robust, enterprise-grade Inventory Management System (IMS) built with a modern
 ---
 
 ## 💅 Key Features (Recently Polished)
-- **Zod Validation**: Unified schema-based validation across frontend and backend.
+b- **Zod & Express-Validator**: Unified schema-based validation across frontend and backend, ensuring strict typing for prices, quantities, and SKU formats.
 - **UX Excellence**: Skeleton loaders for all data-fetching states and refined empty states.
 - **Safety First**: Proactive handling of `null`/`undefined` data and global error interception for API failures.
 - **Visual Feedback**: Mandatory fields marked clearly and real-time toast notifications for all operations.
